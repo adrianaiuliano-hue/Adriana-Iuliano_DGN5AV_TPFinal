@@ -1,0 +1,3825 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* PALETA DE COLORES */
+
+:root {
+    --coral: #E95D63;
+    --turquesa: #39AEB5;
+    --violeta: #8061A8;
+    --amarillo: #F5C542;
+
+    --fondo: #DED8E9;
+    --fondo-claro: #F6FBFC;
+
+    --fondo-festival: #F7BCBB;
+    --fondo-video: #C6E5E6;
+    --fondo-actividades: #FDF3E7;
+    --fondo-libros: #D3C8E4;
+    --fondo-ubicacion: #F6FBFC;
+    --fondo-sede: #F9DAD9;
+    --fondo-contacto: #C6E5E6;
+
+    --texto: #2F4156;
+    --titulos: #2F4156;
+    --texto-secundario: #587078;
+}
+
+/* ESTILOS GENERALES */
+
+body {
+    margin: 0;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* CONTENEDORES GENERALES */
+
+.seccion {
+    width: 1900px;
+    max-width: 94%;
+    margin: 10px auto 0;
+    padding: 35px 0;
+    background-color: var(--fondo-claro);
+}
+
+.contenedor {
+    width: 1200px;
+    max-width: 94%;
+    margin: 0 auto;
+}
+
+/* ENCABEZADO Y MENÚ */
+
+.encabezado {
+    min-height: 82px;
+    background-color: var(--fondo-claro);
+    border-bottom: 1px solid #C9DDDD;
+}
+
+.encabezado-contenido {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.acciones-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.boton-menu {
+    display: none;
+}
+
+.logo {
+    display: block;
+    width: 200px;
+    flex-shrink: 0;
+    margin-left: -60px;
+}
+
+.logo img {
+    width: 220px;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* MENÚ CON MOVIMIENTO SUAVE */
+
+.menu a {
+    display: inline-block;
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.menu a:hover {
+    color: var(--coral);
+    transform: translateY(-3px);
+}
+
+/* INICIO */
+
+.inicio {
+    position: relative;
+    overflow: hidden;
+    width: 1900px;
+    max-width: 94%;
+    margin: 10px auto 0;
+    padding: 45px 0;
+    background-color: #FFF8E8;
+}
+
+.inicio-contenido {
+    position: relative;
+    z-index: 2;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.inicio-texto {
+    width: 48%;
+}
+
+.inicio-texto h1 {
+    margin: 0 0 14px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 800;
+}
+
+.inicio-subtitulo {
+    margin: 0 0 25px;
+    color: #4E6872;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.inicio-datos p {
+    margin: 8px 0;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.inicio-datos strong {
+    font-weight: 700;
+}
+
+.inicio-texto .boton {
+    margin-top: 35px;
+}
+
+/* ILUSTRACIÓN PRINCIPAL */
+
+
+   .inicio-ilustracion {
+    position: relative;
+    width: 48%;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.inicio-ilustracion img {
+    position: relative;
+    right: -250px;
+    z-index: 2;
+    width: 850px;
+    max-width: none;
+    height: auto;
+}
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    padding: 12px 26px;
+    background-color: var(--coral);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.boton:hover {
+    background-color: var(--violeta);
+}
+
+.actividades-boton .boton {
+    background-color: var(--turquesa);
+}
+
+.actividades-boton .boton:hover {
+    background-color: var(--violeta);
+}
+
+.libros-texto .boton {
+    background-color: var(--violeta);
+}
+
+.libros-texto .boton:hover {
+    background-color: var(--coral);
+}
+
+/* TÍTULOS DE SECCIÓN */
+
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0 0 28px;
+}
+
+.numero-seccion {
+    color: var(--turquesa);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.titulo-seccion h2 {
+    margin: 0;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.introduccion-seccion {
+    margin: 0 0 28px;
+    color: var(--texto-secundario);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* EL FESTIVAL */
+
+.festival {
+    background-color: var(--fondo-festival);
+}
+
+.festival-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.festival .titulo-seccion {
+    margin-bottom: 15px;
+    transform: translateY(100px);
+}
+
+.festival-texto {
+    width: 44%;
+    padding-top: 110px;
+}
+
+.festival-texto p {
+    margin: 0 0 15px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.texto-destacado {
+    color: #30485A;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.festival-imagen {
+    width: 51%;
+}
+
+.festival-imagen img {
+    width: 100%;
+    height: auto;
+}
+
+.festival-imagen,
+.video-creativo-multimedia {
+    transform: translateX(60px);
+}
+
+/* VIDEO CREATIVO */
+
+.video-creativo {
+    width: 1900px;
+    max-width: 94%;
+    margin: 10px auto 0;
+    padding: 42px 0;
+    background-color: var(--fondo-video);
+    box-sizing: border-box;
+}
+
+.video-creativo .contenedor {
+    width: 1200px;
+    max-width: 94%;
+    margin: 0 auto;
+}
+
+.video-creativo-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+
+.video-creativo-texto {
+    width: 44%;
+    text-align: left;
+}
+
+.video-creativo-texto h2 {
+    margin: 0 0 16px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 32px;
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+.video-creativo-texto p {
+    margin: 0 0 15px;
+    color: var(--texto);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.video-creativo-multimedia {
+    width: 51%;
+}
+
+.video-creativo-multimedia video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    border-radius: 8px;
+}
+
+/* ACTIVIDADES */
+
+.actividades {
+    background-color: var(--fondo-actividades);
+}
+
+.actividades-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.actividad {
+    width: 20%;
+    text-align: center;
+}
+
+.actividad-icono {
+    width: 105px;
+    height: 105px;
+    margin: 0 auto 15px;
+}
+
+.actividad-icono img {
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+}
+
+.actividad h3 {
+    min-height: 42px;
+    margin: 0 0 9px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.actividad p {
+    margin: 0;
+    color: #62777D;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.actividades-boton {
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* LIBROS INFANTILES */
+
+.libros {
+    background-color: var(--fondo-libros);
+}
+
+.libros-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.libros-imagen {
+    width: 53%;
+}
+
+.libros-imagen img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.libros-texto {
+    width: 42%;
+}
+
+.libros-texto h3 {
+    margin: 0 0 13px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.libros-texto p {
+    margin: 0 0 14px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.libros-texto ul {
+    margin: 12px 0 20px;
+    padding-left: 22px;
+}
+
+.libros-texto li {
+    margin-bottom: 7px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* CÓMO LLEGAR */
+
+.ubicacion {
+    background-color: var(--fondo-ubicacion);
+}
+
+.ubicacion-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+.mapa {
+    width: 55%;
+}
+
+.mapa img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.transporte {
+    width: 40%;
+}
+
+.transporte h3 {
+    margin: 0 0 12px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.transporte p {
+    margin: 0 0 20px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.transporte h4 {
+    margin: 0 0 10px;
+    color: var(--violeta);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.transporte ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.transporte li {
+    margin-bottom: 10px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* EL ESPACIO */
+
+.sede {
+    background-color: var(--fondo-sede);
+}
+
+.recoleta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+.recoleta-imagen {
+    width: 43%;
+}
+
+.recoleta-imagen img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.recoleta-texto {
+    width: 52%;
+}
+
+.etiqueta {
+    color: var(--violeta);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.recoleta-texto h3 {
+    margin: 7px 0 12px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.recoleta-texto p {
+    margin: 0 0 18px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* CONTACTO */
+
+.contacto {
+    background-color: var(--fondo-contacto);
+}
+
+.contacto-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.formulario {
+    width: 48%;
+    padding-right: 35px;
+    border-right: 1px solid #CBDEDE;
+}
+
+.formulario h3,
+.faq h3 {
+    margin: 0 0 12px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.formulario > p {
+    margin: 0 0 18px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.campo {
+    margin-bottom: 14px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #B8CED2;
+    border-radius: 4px;
+    background-color: var(--fondo-claro);
+    color: var(--texto);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: 2px solid var(--turquesa);
+    outline-offset: 1px;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.formulario .boton {
+    margin-top: 3px;
+}
+
+/* PREGUNTAS FRECUENTES */
+
+.faq {
+    width: 48%;
+}
+
+.pregunta {
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #A2B5CD;
+}
+
+.pregunta h4 {
+    margin: 0 0 8px;
+    color: var(--titulos);
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.pregunta p {
+    margin: 0;
+    color: #60747A;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* PIE DE PÁGINA */
+
+.footer {
+    padding: 40px 20px;
+    background-color: #856AAC;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.redes {
+    margin-bottom: 20px;
+}
+
+.redes a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.redes img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    margin: 5px;
+}
+
+.footer p {
+    margin: 6px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* PAGINA FESTIVAL */
+
+/* Fondo general de la página */
+
+body.pagina-festival {
+    background-color: var(--fondo-claro);
+}
+
+/* Franjas a lo ancho */
+
+.pagina-festival .seccion {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 50px 0;
+}
+
+/* PRIMER BLOQUE: PRESENTACIÓN */
+
+.pagina-festival .festival {
+    background-color: var(--fondo-claro);
+}
+
+/* EXPERIENCIA: CELESTE */
+
+.pagina-festival .experiencia-festival {
+    background-color: var(--fondo-video);
+}
+
+/* INFORMACIÓN: LILA */
+
+.pagina-festival .datos-festival {
+    background-color: var(--fondo-libros);
+}
+
+/* TÍTULOS DE LAS TRES SECCIONES */
+
+.pagina-festival .titulo-seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0 0 25px;
+    transform: none;
+}
+
+.pagina-festival .titulo-seccion h1,
+.pagina-festival .titulo-seccion h2 {
+    margin: 0;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+/* NÚMERO Y NOMBRE DE SECCIÓN */
+
+.pagina-festival .numero-seccion {
+    margin: 0;
+    color: var(--titulos);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* PRESENTACIÓN: TEXTO E ILUSTRACIÓN */
+
+.pagina-festival .festival-texto {
+    padding-top: 110px;
+}
+
+.pagina-festival .festival .titulo-seccion {
+    transform: translateY(110px);
+}
+
+.pagina-festival .festival-texto h2,
+.pagina-festival .experiencia-texto h3 {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+/* ILUSTRACIÓN DEL FESTIVAL */
+
+.pagina-festival .festival-imagen {
+    transform: translateY(-50px);
+}
+
+/* INFORMACIÓN DEL EVENTO: TRES COLUMNAS */
+
+.pagina-festival .datos-contenido {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.pagina-festival .dato {
+    flex: 1;
+    min-width: 0;
+    padding: 50px 24px 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.45);
+    border-radius: 12px;
+}
+
+.pagina-festival .dato h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 21px;
+}
+
+.pagina-festival .dato p {
+    margin-top: 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* AJUSTE DEL ESPACIO EN LA UBICACIÓN */
+
+.pagina-festival .dato-lugar p {
+    margin-bottom: 2px;
+}
+
+.pagina-festival .dato-lugar p + p {
+    margin-top: 0;
+}
+/* EXPERIENCIA */
+
+.pagina-festival .experiencia-festival p {
+    font-size: 18px ;
+    line-height: 1.6;
+}
+
+/* PÁGINA ACTIVIDADES */
+
+.seccion-actividades {
+    width: 90%;
+    max-width: 1900px;
+    margin: 60px auto;
+    padding: 20px 0 60px;
+}
+
+/* ENCABEZADO */
+
+.encabezado-actividades {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.encabezado-actividades h1 {
+    color: #263b42;
+    font-family: "Nunito", sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+/* TÍTULO CON ESTRELLITAS */
+
+.titulo-con-estrella {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+.estrella-titulo {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    position: relative;
+    top: -5px;
+    animation: brillo-estrella 2.5s ease-in-out infinite;
+}
+
+/* ESTRELLA IZQUIERDA */
+
+.estrella-izquierda {
+    animation-name: brillo-estrella-inversa;
+}
+
+/* MOVIMIENTO DERECHA */
+
+@keyframes brillo-estrella {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.15) rotate(12deg);
+        opacity: 1;
+    }
+}
+
+/* MOVIMIENTO IZQUIERDA */
+
+@keyframes brillo-estrella-inversa {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.15) rotate(-12deg);
+        opacity: 1;
+    }
+}
+
+.encabezado-actividades p {
+    color: #263b42;
+    font-size: 20px;
+    margin: 0;
+}
+
+/* DISTRIBUCIÓN DE LAS CINCO TARJETAS */
+
+.lista-actividades {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 30px 25px;
+    align-items: stretch;
+}
+
+.lista-actividades article {
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 20px;
+    min-width: 0;
+    box-shadow: 0 5px 14px rgba(38, 59, 66, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* CENTRAR LA SEGUNDA FILA */
+
+.lista-actividades article:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.lista-actividades article:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+/* COLORES */
+
+.actividad-talleres {
+    background-color: #F5C542;
+}
+
+.actividad-cuentacuentos {
+    background-color: #8061A8;
+}
+
+.actividad-exposicion {
+    background-color: #8BBAC5;
+}
+
+.actividad-librosinfantiles {
+    background-color: #ED7C84;
+}
+
+.actividad-espaciocreativo {
+    background-color: #D6C3E0;
+}
+
+/* IMÁGENES */
+
+.actividad-imagen {
+    width: calc(100% - 60px);
+    height: 350px;
+    margin: 15px 30px 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.actividad-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+/* TEXTOS */
+
+.actividad-texto {
+    padding: 24px 22px 28px;
+    text-align: center;
+    flex: 1;
+}
+
+.actividad-texto h3 {
+    color: #263b42;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.actividad-texto p {
+    color: #263b42;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.actividad-cuentacuentos .actividad-texto h3,
+.actividad-cuentacuentos .actividad-texto p {
+    color: #F6FBFC;
+}
+
+/* MOVIMIENTO SUAVE */
+
+.lista-actividades article:hover {
+    transform: translateY(-5px);
+}
+
+.lista-actividades article:hover .actividad-imagen img {
+    transform: scale(1.04);
+}
+.salto-actividades {
+    display: none;
+}
+
+/* PÁGINA LIBROS */
+
+.libros-principal {
+    text-align: center;
+    padding: 60px 0 35px;
+}
+
+.libros-principal h1 {
+    color: #2F4156;
+    font-family: "Nunito", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.libros-descripcion {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.libros-destacados {
+    padding: 40px 0 70px;
+    text-align: center;
+}
+
+.libros-destacados h2,
+.libros-cierre h2 {
+    color: #2F4156;
+    margin-bottom: 15px;
+}
+
+.libros-subtitulo {
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.lista-libros {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.libro {
+    background-color: #f6fbfc;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(38, 59, 66, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.libro:hover {
+    transform: translateY(-5px);
+}
+
+.libro-imagen {
+    height: 280px;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.libro-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.libro:hover .libro-imagen img {
+    transform: scale(1.04);
+}
+
+.libro-texto {
+    padding: 10px 22px 25px;
+}
+
+.libro-texto h3 {
+    color: #477c93;
+    margin-bottom: 12px;
+}
+
+.libro-texto p {
+    line-height: 1.7;
+}
+
+.libros-cierre {
+    background-color: #f6fbfc;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.libros-cierre p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+.libro-autor {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.libro-ilustrador {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+.lista-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.productos {
+    background-color: #F0E8F7;
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 20px;
+}
+.productos-destacados {
+    margin-bottom: 50px;
+}
+/* CARRITO EN EL MENÚ */
+
+.tienda h1 {
+    margin-bottom: 8px;
+}
+
+.tienda .subtitulo-tienda {
+    margin-top: 0;
+    margin-bottom: 35px;
+}
+.carrito-menu {
+    position: relative;
+}
+
+.boton-carrito {
+    background-color: #856AAC;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.boton-carrito:hover {
+    background-color: #6D548F;
+}
+
+.carrito-cantidad {
+    display: inline-block;
+    margin-left: 4px;
+    background-color: #FFFFFF;
+    color: #856AAC;
+    border-radius: 50%;
+    min-width: 20px;
+    padding: 2px;
+    text-align: center;
+}
+
+.panel-carrito {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 300px;
+    padding: 22px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8CBE8;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(38, 59, 66, 0.15);
+    z-index: 1000;
+}
+
+.panel-carrito[hidden] {
+    display: none;
+}
+
+.panel-carrito h2 {
+    color: #477c93;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.carrito-total {
+    border-top: 1px solid #E5DCEC;
+    padding-top: 15px;
+    margin-top: 15px;
+    text-align: right;
+    font-size: 16px;
+}
+.producto-carrito:last-child {
+    border-bottom: none;
+}
+
+/* TARJETAS DE PRODUCTOS */
+
+.productos {
+    display: flex;
+    flex-direction: column;
+    background-color: #F0E8F7;
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(38, 59, 66, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.productos:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(38, 59, 66, 0.12);
+}
+
+.productos-texto {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.productos-texto .producto-precio {
+    margin-top: auto;
+}
+
+/* BOTONES AGREGAR AL CARRITO */
+
+.productos .agregar-carrito {
+    display: inline-block;
+    align-self: flex-start;
+    width: auto;
+    margin-top: 12px;
+    padding: 10px 16px;
+    background-color: var(--violeta);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.productos .agregar-carrito:hover {
+    background-color: var(--coral);
+}
+
+/* CARRITO DESPLEGABLE */
+
+.carrito-menu {
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* BOTÓN DEL CARRITO */
+
+.boton-carrito {
+    background-color: var(--violeta);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    width: auto;
+    min-width: max-content;
+}
+
+.boton-carrito:hover {
+    background-color: var(--coral);
+}
+
+/* CANTIDAD DE PRODUCTOS */
+
+.carrito-cantidad {
+    display: inline-block;
+    margin-left: 4px;
+    background-color: #FFFFFF;
+    color: var(--violeta);
+    border-radius: 50%;
+    min-width: 20px;
+    padding: 2px;
+    text-align: center;
+}
+
+/* PANEL DESPLEGABLE */
+
+.panel-carrito {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 300px;
+    padding: 22px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8CBE8;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(38, 59, 66, 0.15);
+    z-index: 1000;
+}
+
+.panel-carrito[hidden] {
+    display: none;
+}
+
+.panel-carrito h2 {
+    color: var(--titulos);
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+/* BOTÓN CONTINUAR CON LA COMPRA */
+
+.continuar-compra {
+    display: inline-block;
+    width: auto;
+    min-width: max-content;
+    padding: 10px 18px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* TOTAL DEL CARRITO */
+
+.carrito-total {
+    border-top: 1px solid #E5DCEC;
+    padding-top: 15px;
+    margin-top: 15px;
+    text-align: right;
+    font-size: 16px;
+}
+.salto-actividades {
+    display: block;
+}
+
+
+.productos-imagen img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+}
+
+.productos-texto {
+    padding-top: 15px;
+}
+
+.productos .agregar-carrito {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 16px;
+    background-color: var(--violeta);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.productos .agregar-carrito:hover {
+    background-color: var(--coral);
+}
+
+/* PÁGINA DATOS PERSONALES */
+
+.datos-compra {
+    width: 100%;
+    padding: 55px 0 70px;
+    background-color: var(--fondo-claro);
+}
+
+.datos-compra h1 {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.datos-compra > .contenedor > p {
+    color: var(--texto-secundario);
+    margin-bottom: 30px;
+}
+
+.pasos-compra {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+    padding: 18px;
+    background-color: #F0E8F7;
+    border-radius: 12px;
+}
+
+.pasos-compra span {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pasos-compra .paso-activo {
+    color: var(--violeta);
+}
+
+.formulario-compra {
+    max-width: 700px;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(38, 59, 66, 0.08);
+}
+
+.formulario-compra h2 {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    margin: 0 0 25px;
+}
+
+.campo-compra {
+    margin-bottom: 18px;
+}
+
+.campo-compra label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.campo-compra input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C9DDDD;
+    border-radius: 7px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+}
+
+.campo-compra input:focus {
+    outline: 2px solid var(--turquesa);
+}
+
+.botones-compra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.boton-volver {
+    color: var(--violeta);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.boton-volver:hover {
+    color: var(--coral);
+}
+
+/* Efecto de aumento en botones */
+
+.fx-magnet {
+    transition: transform 0.3s ease;
+}
+
+.fx-magnet:hover {
+    transform: scale(1.1);
+}
+
+/* Opciones de medios de pago */
+
+.campo-compra input[type="radio"] {
+    width: auto;
+    padding: 0;
+    margin-right: 8px;
+    accent-color: var(--violeta);
+    border-radius: 50%;
+}
+
+/* CONFIRMACIÓN DEL PEDIDO */
+
+.confirmacion-pedido {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.icono-confirmacion {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background-color: #D8F0E5;
+    color: #36866A;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 65px;
+}
+
+.confirmacion-pedido p {
+    margin-bottom: 15px;
+    color: var(--texto-secundario);
+}
+
+.confirmacion-pedido .botones-compra {
+    justify-content: center;
+}
+
+/* Animación del menú */
+.menu a {
+    position: relative;
+    text-decoration: none;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: var(--coral);
+    transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+/* HISTORIAL DE PEDIDOS */
+
+.historial-pedidos {
+    width: 100%;
+    padding: 55px 0 70px;
+    background-color: var(--fondo-claro);
+}
+
+.historial-pedidos h1 {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.historial-pedidos > .contenedor > p {
+    color: var(--texto-secundario);
+    margin-bottom: 30px;
+}
+
+.pedido-card {
+    max-width: 800px;
+    margin-bottom: 22px;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(38, 59, 66, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pedido-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(38, 59, 66, 0.12);
+}
+
+.pedido-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #E5E9EC;
+}
+
+.pedido-encabezado span:first-child {
+    color: var(--texto-secundario);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.pedido-encabezado h2 {
+    color: var(--violeta);
+    font-family: "Nunito", sans-serif;
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+.pedido-estado {
+    padding: 7px 13px;
+    border-radius: 20px;
+    background-color: #D8F0E5;
+    color: #36866A;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pedido-detalle {
+    padding: 18px 0;
+}
+
+.pedido-detalle p {
+    margin-bottom: 9px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.pedido-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #E5E9EC;
+}
+
+.pedido-total strong {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 22px;
+}
+
+
+.tarjeta-ilustrador img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+/* ILUSTRADORES */
+
+.ilustradores {
+    width: 100%;
+    padding: 55px 0 70px;
+    background-color: var(--fondo-claro);
+}
+
+.ilustradores h1 {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.biografia {
+    color: var(--texto-secundario);
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+/* LISTA DE ILUSTRADORES */
+
+.lista-ilustradores {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* TARJETAS */
+
+.ilustrador {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(38, 59, 66, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ilustrador:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(38, 59, 66, 0.13);
+}
+
+/* IMÁGENES */
+
+.ilustrador .libro-imagen {
+    width: 230px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.ilustrador .libro-imagen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.ilustrador:hover .libro-imagen img {
+    transform: scale(1.04);
+}
+
+/* TEXTOS */
+
+.ilustrador .libro-texto {
+    flex: 1;
+}
+
+.ilustrador .libro-texto h3 {
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.ilustrador .libro-texto p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.8;
+}
+.subtitulo-ilustradores {
+    margin: 0 0 35px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 19px;
+    line-height: 1.4;
+}
+.ilustradores h1 {
+    text-align: center;
+}
+
+.subtitulo-ilustradores {
+    margin: 0 0 35px;
+    color: var(--titulos);
+    font-family: "Nunito", sans-serif;
+    font-size: 19px;
+    line-height: 1.4;
+    text-align: center;
+}
+   
+.salto-celular {
+    display: none;
+}
+
+  /* FOOTER */
+
+    .footer {
+        padding: 30px 15px;
+    }
+
+    .footer p {
+        font-size: 13px;
+    }
+
+    /* BOTÓN MENÚ OCULTO POR DEFECTO */
+
+.pagina-inicio .boton-menu {
+    display: none;
+}
+
+/* NAVBAR BOOTSTRAP - ESTILO ORIGINAL */
+
+.encabezado .navbar {
+    margin-left: auto;
+    padding: 0;
+    flex: 0 0 auto;
+}
+
+.encabezado .navbar-collapse {
+    flex-grow: 0;
+}
+
+.encabezado .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.encabezado .navbar-nav .nav-link {
+    display: inline-block;
+    font-family: "Poppins", sans-serif;
+    color: #2f4156;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.encabezado .navbar-nav .nav-link:hover {
+    color: var(--coral);
+    transform: translateY(-3px);
+}
+
+/* NAVBAR - TRANSICIÓN MÁS RÁPIDA */
+
+.navbar-collapse.collapsing {
+    transition: height 0.15s ease;
+}
+/* FONDO CELESTE DE LA TIENDA */
+
+.pagina-tienda {
+    background-color: #F6FBFC;
+}
+
+/* PRODUCTOS DENTRO DEL CARRITO */
+
+.producto-carrito {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #E5DCEC;
+}
+
+.producto-carrito p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--texto);
+}
+
+/* BOTÓN ELIMINAR */
+
+.eliminar-producto {
+    background: none;
+    border: none;
+    color: var(--coral);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.eliminar-producto:hover {
+    text-decoration: underline;
+}
+
+/* BOTONES DEL CARRITO */
+
+.acciones-carrito {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.seguir-comprando {
+    background-color: var(--violeta);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+    .seguir-comprando:hover {
+    background-color: var(--coral);
+}
+    body.pagina-tienda {
+    background-color: #EBF6F8;
+}
+
+/* FONDO CELESTE DE LA TIENDA */
+
+body.pagina-tienda {
+    background-color: #F6FBFC;
+}
+
+/* MEDIA QUERY: (min-width: 769px) */
+@media (min-width: 769px) {
+    .actividad-talleres .actividad-texto p,
+    .actividad-espaciocreativo .actividad-texto p {
+        font-size: 15px;
+    }
+}
+
+/* MEDIA QUERY: (max-width: 600px) */
+@media (max-width: 600px) {
+    .pasos-compra {
+        flex-direction: column;
+    }
+
+    .botones-compra {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botones-compra .boton {
+        text-align: center;
+    }
+    .pedido-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pedido-card {
+        padding: 20px;
+    }
+}
+
+/* MEDIA QUERY: (max-width: 1100px) */
+@media (max-width: 1100px) {
+    /* ENCABEZADO */
+
+    .encabezado-contenido {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 0 18px;
+    }
+
+    .logo {
+        width: 180px;
+        margin-left: 0;
+    }
+
+    .logo img {
+        width: 180px;
+    }
+
+    .acciones-encabezado {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-left: auto;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-left: 0;
+    }
+
+    .menu.activo {
+        display: flex;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .boton-menu {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        width: 25px;
+        height: 18px;
+        padding: 0;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+    .boton-menu span {
+        display: block;
+        width: 25px;
+        height: 2px;
+        background-color: #263B42;
+        border-radius: 2px;
+    }
+   /* MOSTRAR HAMBURGUESA EN TABLET Y CELULAR */
+
+.boton-menu {
+    display: flex;
+}
+
+    /* PRODUCTOS */
+
+    .lista-productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .productos-imagen img {
+        height: 250px;
+    }
+
+    /* PRESENTACIÓN */
+
+    .seccion-tienda.principal {
+        padding: 45px 0 30px;
+        text-align: center;
+    }
+
+    .subtitulo-tienda {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    /* AJUSTES DE INICIO Y ACTIVIDADES */
+
+    .festival-imagen,
+    .video-creativo-multimedia {
+        transform: none;
+    }
+
+    .actividades-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 22px;
+    }
+
+    .actividad {
+        width: 100%;
+    }
+
+    .actividad:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 11px);
+        justify-self: center;
+    }
+    .pagina-inicio .encabezado-contenido {
+        width: 94%;
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 0 18px;
+    }
+
+    .pagina-inicio .logo {
+        width: 180px;
+        margin-left: 0;
+    }
+
+    .pagina-inicio .logo img {
+        width: 180px;
+    }
+
+    .pagina-inicio .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .pagina-inicio .menu a {
+        font-size: 12px;
+    }
+
+    .pagina-inicio .inicio-ilustracion {
+    width: 100%;
+    min-height: auto;
+    justify-content: center;
+    overflow: hidden;
+}
+
+
+.pagina-inicio .inicio-ilustracion img {
+    display: block;
+    position: relative;
+    right: 0;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+}
+
+    .pagina-inicio .festival-imagen {
+    transform: none;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+   }
+
+   .pagina-inicio .video-creativo-multimedia {
+    transform: none;
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+   }
+
+    .pagina-inicio .contenedor,
+    .pagina-inicio .video-creativo .contenedor {
+        width: 94%;
+    }
+
+    .pagina-inicio .festival-texto p,
+    .pagina-inicio .video-creativo-texto p,
+    .pagina-inicio .libros-texto p,
+    .pagina-inicio .transporte p,
+    .pagina-inicio .recoleta-texto p {
+        font-size: 16px;
+    }
+
+    .pagina-inicio .actividad p {
+        font-size: 15px;
+    }
+ /* INICIO - DISTRIBUCIÓN PARA TABLET */
+
+.pagina-inicio .inicio-contenido {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.pagina-inicio .inicio-ilustracion {
+    order: -1;
+    width: 100%;
+    min-height: auto;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.pagina-inicio .inicio-ilustracion img {
+    display: block;
+    position: relative;
+    right: 0;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: contain;
+}
+
+.pagina-inicio .inicio-texto {
+    width: 100%;
+    text-align: center;
+}
+
+.pagina-inicio .inicio-texto .boton {
+    display: table;
+    margin: 20px auto 0;
+}   
+}
+
+/* MEDIA QUERY: (max-width: 768px) */
+@media (max-width: 768px) {
+    .seccion-actividades {
+        width: 92%;
+        margin: 35px auto;
+        padding: 15px 0 40px;
+    }
+
+    .encabezado-actividades {
+        margin-bottom: 30px;
+    }
+
+    .encabezado-actividades h1 {
+        font-size: 34px;
+    }
+
+    .encabezado-actividades p {
+        font-size: 17px;
+    }
+
+    .lista-actividades {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .lista-actividades article,
+    .lista-actividades article:nth-child(4),
+    .lista-actividades article:nth-child(5) {
+        width: 100%;
+        min-height: 230px;
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .actividad-imagen {
+        width: 42%;
+        height: auto;
+        min-height: 230px;
+        margin: 15px 0 15px 15px;
+    }
+
+    .actividad-texto {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        text-align: left;
+    }
+
+    .actividad-texto h3 {
+        font-size: 20px;
+    }
+
+    .actividad-texto p {
+        font-size: 14px;
+    }
+    .panel-carrito {
+        position: fixed;
+        top: 90px;
+        right: 15px;
+        width: min(300px, calc(100vw - 30px));
+    }
+   
+      /* ENCABEZADO */
+
+     .encabezado {
+     min-height: auto;
+     }
+
+    .encabezado-contenido {
+    min-height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    gap: 15px;
+    }
+
+    .logo {
+        width: 155px;
+        order: 1;
+    }
+
+    .logo img {
+        width: 155px;
+    }
+
+    .acciones-encabezado {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 12px;
+        margin-left: auto;
+        flex-shrink: 0;
+        order: 2;
+    }
+
+    .menu {
+        display: none;
+        order: 3;
+        flex-basis: 100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-left: 0;
+        padding: 10px 0 15px;
+    }
+
+    .menu.activo {
+        display: flex;
+    }
+
+    .menu a {
+        display: block;
+        width: 100%;
+        padding: 0 0 12px;
+        border-bottom: 1px solid rgba(47, 65, 86, 0.45);
+        text-align: left;
+        font-size: 12px;
+    }
+
+    .menu a:last-child {
+        border-bottom: none;
+    }
+
+    .boton-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        width: 25px;
+        height: 18px;
+        padding: 0;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+    .boton-menu span {
+        display: block;
+        width: 25px;
+        height: 2px;
+        background-color: #263B42;
+        border-radius: 2px;
+    }
+
+    .carrito-menu {
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+
+    .boton-carrito {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 8px 10px;
+        font-size: 20px;
+    }
+
+    .texto-carrito {
+        display: none;
+    }
+
+    .carrito-cantidad {
+        font-size: 11px;
+        min-width: 18px;
+    }
+
+    /* PRESENTACIÓN DE LA TIENDA */
+
+    .seccion-tienda.principal {
+        padding: 38px 0 25px;
+    }
+
+    .seccion-tienda h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        margin: 0 0 12px;
+        font-family: "Nunito", sans-serif;
+        font-weight: 800;
+    }
+
+    .subtitulo-tienda {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* PRODUCTOS */
+
+    .productos-destacados {
+        margin-bottom: 35px;
+    }
+
+    .lista-productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .productos {
+        padding: 15px;
+    }
+
+    .productos-imagen img {
+        height: 210px;
+    }
+
+    .productos-texto h3 {
+        font-size: 18px;
+        line-height: 1.3;
+    }
+
+    .productos-texto p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .productos .agregar-carrito {
+        align-self: stretch;
+        width: 100%;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    /* CARRITO */
+
+.panel-carrito {
+    position: fixed;
+    top: 75px;
+    right: 15px;
+    bottom: 15px;
+    left: 15px;
+    width: auto;
+    max-width: 380px;
+    max-height: none;
+    margin-left: auto;
+    overflow-y: auto;
+    z-index: 9999;
+    background-color: #FFFFFF;
+}
+
+.panel-carrito[hidden] {
+    display: none;
+}
+
+.continuar-compra {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+    white-space: normal;
+}
+
+/* ENCABEZADO DE FESTIVAL */
+
+.pagina-festival .encabezado-contenido {
+    position: relative;
+    flex-wrap: nowrap;
+    min-height: 65px;
+}
+
+.pagina-festival .acciones-encabezado {
+    position: static;
+    margin-left: auto;
+    flex-shrink: 0;
+    order: 2;
+}
+
+.pagina-festival .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    flex-basis: auto;
+    margin: 0;
+    padding: 15px;
+    background-color: #FFFFFF;
+    z-index: 1000;
+}
+
+.pagina-festival .menu.activo {
+    display: flex;
+}
+
+/* ENCABEZADO DE INICIO */
+
+.pagina-inicio .encabezado {
+    min-height: auto;
+}
+
+.pagina-inicio .encabezado-contenido {
+    min-height: auto;
+    padding: 15px 0;
+    gap: 15px;
+}
+
+.pagina-inicio .logo,
+.pagina-inicio .logo img {
+    width: 155px;
+}
+
+.pagina-inicio .menu {
+    justify-content: center;
+    gap: 12px 16px;
+}
+
+.pagina-inicio .menu a {
+    font-size: 12px;
+}
+
+.pagina-inicio .boton-menu {
+    display: none;
+    width: 0;
+    height: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+}
+
+    /* CONTENEDORES */
+
+    .pagina-inicio .inicio,
+    .pagina-inicio .seccion,
+    .pagina-inicio .video-creativo {
+        width: 94%;
+        max-width: 94%;
+    }
+
+    .pagina-inicio .contenedor,
+    .pagina-inicio .video-creativo .contenedor {
+        width: 94%;
+        max-width: 94%;
+    }
+
+    .pagina-inicio .seccion {
+        padding: 30px 0;
+    }
+
+    /* INICIO */
+
+    .pagina-inicio .inicio {
+        padding: 35px 0 20px;
+    }
+
+    .pagina-inicio .inicio-contenido {
+        min-height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .pagina-inicio .inicio-texto {
+        width: 100%;
+        text-align: center;
+    }
+
+    .pagina-inicio .inicio-texto h1 {
+        font-size: 40px;
+        line-height: 1.1;
+    }
+
+    .pagina-inicio .inicio-subtitulo {
+        font-size: 18px;
+    }
+
+    .pagina-inicio .inicio-datos p {
+        font-size: 16px;
+    }
+
+    .pagina-inicio .inicio-texto .boton {
+        margin-top: 20px;
+    }
+
+    .pagina-inicio .inicio-ilustracion {
+        width: 100%;
+        min-height: auto;
+        justify-content: center;
+    }
+
+    .pagina-inicio .inicio-ilustracion img {
+        width: 100%;
+        max-width: 480px;
+        right: 0;
+    }
+
+    /* TÍTULOS */
+
+    .pagina-inicio .titulo-seccion {
+        margin-bottom: 22px;
+    }
+
+    .pagina-inicio .titulo-seccion h2 {
+        font-size: 30px;
+    }
+
+    .pagina-inicio .introduccion-seccion {
+        font-size: 16px;
+    }
+
+    /* FESTIVAL */
+
+    .pagina-inicio .festival .titulo-seccion {
+        transform: none;
+    }
+
+    .pagina-inicio .festival-contenido {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .pagina-inicio .festival-texto {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .pagina-inicio .festival-texto p {
+        font-size: 16px;
+    }
+
+    .pagina-inicio .festival-imagen {
+        width: 100%;
+        transform: none;
+    }
+
+    /* VIDEO */
+
+    .pagina-inicio .video-creativo {
+        padding: 30px 0;
+    }
+
+    .pagina-inicio .video-creativo-contenido {
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+    }
+
+    .pagina-inicio .video-creativo-texto {
+        width: 100%;
+    }
+
+    .pagina-inicio .video-creativo-texto h2 {
+        font-size: 28px;
+    }
+
+    .pagina-inicio .video-creativo-texto p {
+        font-size: 16px;
+    }
+
+    .pagina-inicio .video-creativo-multimedia {
+        width: 100%;
+        transform: none;
+    }
+
+    .pagina-inicio .video-creativo-multimedia video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* ACTIVIDADES */
+
+    .pagina-inicio .actividades-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 20px;
+    }
+
+    .pagina-inicio .actividad {
+        width: 100%;
+    }
+
+    .pagina-inicio .actividad-icono,
+    .pagina-inicio .actividad-icono img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .pagina-inicio .actividad h3 {
+        font-size: 17px;
+    }
+
+    .pagina-inicio .actividad p {
+        font-size: 14px;
+    }
+
+    /* LIBROS */
+
+    .pagina-inicio .libros-contenido {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .pagina-inicio .libros-imagen {
+        width: 100%;
+    }
+
+    .pagina-inicio .libros-imagen img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .pagina-inicio .libros-texto {
+        width: 100%;
+    }
+
+    .pagina-inicio .libros-texto h3 {
+        font-size: 22px;
+    }
+
+    .pagina-inicio .libros-texto p,
+    .pagina-inicio .libros-texto li {
+        font-size: 16px;
+    }
+
+    /* CÓMO LLEGAR */
+
+    .pagina-inicio .ubicacion-contenido {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .pagina-inicio .mapa,
+    .pagina-inicio .transporte {
+        width: 100%;
+    }
+
+    .pagina-inicio .mapa img {
+        height: 300px;
+    }
+
+    .pagina-inicio .transporte p,
+    .pagina-inicio .transporte li {
+        font-size: 16px;
+    }
+
+    /* EL ESPACIO */
+
+    .pagina-inicio .recoleta {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .pagina-inicio .recoleta-imagen,
+    .pagina-inicio .recoleta-texto {
+        width: 100%;
+    }
+
+    .pagina-inicio .recoleta-imagen img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .pagina-inicio .recoleta-texto p {
+        font-size: 16px;
+    }
+
+    /* CONTACTO Y FAQ */
+
+    .pagina-inicio .contacto-contenido {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .pagina-inicio .formulario,
+    .pagina-inicio .faq {
+        width: 100%;
+    }
+
+    .pagina-inicio .formulario {
+        padding-right: 0;
+        padding-bottom: 25px;
+        border-right: none;
+        border-bottom: 1px solid #CBDEDE;
+    }
+
+    /* FOOTER */
+
+    .pagina-inicio .footer {
+        padding: 30px 15px;
+    }
+
+    .pagina-inicio .footer p {
+        font-size: 13px;
+    }
+}
+
+/* MEDIA QUERY: (min-width: 577px)  (max-width: 1100px) */
+
+@media (min-width: 577px) and (max-width: 1100px) {
+    .pagina-festival .festival .titulo-seccion {
+        transform: translateY(30px);
+    }
+
+    .pagina-festival .festival .festival-texto {
+        position: relative;
+        top: -70px;
+    }
+    .pagina-ilustradores .encabezado-contenido {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .pagina-ilustradores .acciones-encabezado {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+        order: 2;
+    }
+
+    .pagina-ilustradores .boton-menu {
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+        width: 25px;
+        height: 18px;
+        position: relative;
+        flex-shrink: 0;
+    }
+
+    .pagina-ilustradores .menu {
+        order: 3;
+        width: 100%;
+    }
+    .pagina-libros .encabezado-contenido {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .pagina-libros .logo {
+        order: 1;
+    }
+
+    .pagina-libros .acciones-encabezado {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+        order: 2;
+    }
+
+    .pagina-libros .boton-menu {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: space-between;
+        width: 25px;
+        height: 18px;
+        padding: 0;
+        flex-shrink: 0;
+        position: relative;
+    }
+
+    .pagina-libros .boton-menu span {
+        display: block;
+        width: 100%;
+        height: 2px;
+    }
+
+    .pagina-libros .menu {
+        order: 3;
+        width: 100%;
+    }
+}
+
+/* MEDIA QUERY: (max-width: 576px) */
+
+@media (max-width: 576px) {
+    .seccion-actividades {
+        width: 90%;
+        margin: 25px auto;
+        padding: 10px 0 35px;
+    }
+
+    .encabezado-actividades {
+        margin-bottom: 25px;
+    }
+
+    .encabezado-actividades h1 {
+        font-size: 30px;
+    }
+
+    .encabezado-actividades p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .lista-actividades {
+        gap: 22px;
+    }
+
+    .lista-actividades article,
+    .lista-actividades article:nth-child(4),
+    .lista-actividades article:nth-child(5) {
+        flex-direction: column;
+        min-height: 0;
+        width: 100%;
+    }
+
+    .actividad-imagen {
+        width: calc(100% - 30px);
+        height: 210px;
+        min-height: 0;
+        margin: 15px 15px 0;
+    }
+
+    .actividad-texto {
+        padding: 18px 18px 22px;
+        text-align: center;
+    }
+
+    .actividad-texto h3 {
+        font-size: 19px;
+        margin-bottom: 8px;
+    }
+
+    .actividad-texto p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+.salto-escritorio-actividades {
+    display: none;
+}
+    .salto-celular {
+        display: inline;
+   }
+
+    /* ENCABEZADO DE FESTIVAL */
+
+    .pagina-festival .encabezado-contenido {
+        width: 92%;
+    }
+
+    .pagina-festival .logo {
+        width: 140px;
+    }
+
+    .pagina-festival .logo img {
+        width: 140px;
+    }
+
+    .pagina-festival .menu {
+        justify-content: center;
+        gap: 12px 14px;
+    }
+
+    .pagina-festival .menu a {
+        font-size: 11px;
+        position: relative;
+        z-index: 2;
+        pointer-events: auto;
+    }
+
+    .pagina-festival .acciones-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-left: auto;
+    flex-wrap: nowrap;
+}
+
+.pagina-festival .carrito-menu {
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+    position: relative;
+    z-index: 3;
+}
+
+.pagina-festival .boton-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 25px;
+    height: 18px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.pagina-festival .boton-menu span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background-color: #263B42;
+    border-radius: 2px;
+}
+
+    .pagina-festival .boton-carrito {
+        padding: 10px 16px;
+    }
+
+    /* PRESENTACIÓN */
+
+    .seccion-tienda.principal {
+        padding: 32px 0 22px;
+    }
+
+    .seccion-tienda h1 {
+        font-size: 28px;
+    }
+
+    .subtitulo-tienda {
+        font-size: 14px;
+        padding: 0 5px;
+    }
+
+    /* PRODUCTOS */
+
+    .lista-productos {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .productos {
+        max-width: 420px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 18px;
+    }
+
+    .productos-imagen img {
+        height: 250px;
+    }
+
+    .productos-texto {
+        padding-top: 15px;
+    }
+
+    .productos-texto h3 {
+        font-size: 19px;
+    }
+
+    .productos-texto p {
+        font-size: 14px;
+    }
+
+    .productos-texto .producto-precio {
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    .productos .agregar-carrito {
+        align-self: stretch;
+        width: 100%;
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    /* CARRITO */
+
+    .panel-carrito {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        width: auto;
+        max-width: none;
+        padding: 18px;
+    }
+
+    .producto-carrito {
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .producto-carrito p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .acciones-carrito {
+        gap: 9px;
+    }
+
+    .acciones-carrito .boton,
+    .seguir-comprando {
+        width: 100%;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 28px 12px;
+    }
+
+    .redes {
+        margin-bottom: 15px;
+    }
+
+    .redes img {
+        width: 29px;
+        height: 29px;
+    }
+
+    .footer p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+/* ENCABEZADO DE INICIO */
+
+.pagina-inicio .encabezado-contenido {
+    width: 94%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.pagina-inicio .logo,
+.pagina-inicio .logo img {
+    width: 140px;
+}
+
+.pagina-inicio .boton-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 18px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.pagina-inicio .boton-menu span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #263B42;
+    border-radius: 2px;
+}
+
+.pagina-inicio .menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 15px;
+    padding: 10px 0 15px;
+}
+
+.pagina-inicio .menu.activo {
+    display: flex;
+}
+
+/* LÍNEAS DE SEPARACIÓN DEL MENÚ */
+
+.pagina-inicio .menu a {
+    display: block;
+    width: 100%;
+    padding: 0 0 12px;
+    border-bottom: 1px solid rgba(47, 65, 86, 0.45);
+    text-align: left;
+    font-size: 13px;
+}
+
+.pagina-inicio .menu a:last-child {
+    border-bottom: none;
+}
+    /* CONTENEDORES */
+
+    .pagina-inicio .inicio,
+    .pagina-inicio .seccion,
+    .pagina-inicio .video-creativo {
+        width: 96%;
+        max-width: 96%;
+    }
+
+    .pagina-inicio .contenedor,
+    .pagina-inicio .video-creativo .contenedor {
+        width: 92%;
+        max-width: 92%;
+    }
+
+    .pagina-inicio .seccion {
+        padding: 25px 0;
+    }
+
+    /* INICIO */
+
+    .pagina-inicio .inicio {
+        padding: 28px 0 15px;
+    }
+    .pagina-inicio .inicio-contenido {
+    flex-direction: column;
+    }
+
+    .pagina-inicio .inicio-ilustracion {
+    order: -1;
+    
+    }
+
+    .pagina-inicio .inicio-texto h1 {
+        font-size: 32px;
+    }
+
+    .pagina-inicio .inicio-subtitulo {
+    font-size: 16px;
+    line-height: 1.3;
+    max-width: 300px;
+    margin: 0 auto 18px;
+    text-align: center;
+    }
+
+    .pagina-inicio .inicio-datos p {
+        font-size: 14px;
+    }
+
+    .pagina-inicio .inicio-ilustracion img {
+        max-width: 380px;
+    }
+
+    /* TÍTULOS */
+
+    .pagina-inicio .titulo-seccion h2 {
+        font-size: 26px;
+    }
+
+    .pagina-inicio .numero-seccion {
+        font-size: 14px;
+    }
+
+    /* FESTIVAL */
+
+    .pagina-inicio .festival-texto p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .pagina-inicio .texto-destacado {
+        font-size: 17px;
+    }
+
+    /* VIDEO */
+
+    .pagina-inicio .video-creativo {
+        padding: 25px 0;
+    }
+
+    .pagina-inicio .video-creativo-texto h2 {
+        font-size: 25px;
+    }
+
+    .pagina-inicio .video-creativo-texto p {
+        font-size: 15px;
+    }
+
+    /* ACTIVIDADES */
+
+    .pagina-inicio .actividades-grid {
+        gap: 25px 14px;
+    }
+
+    .pagina-inicio .actividad-icono,
+    .pagina-inicio .actividad-icono img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .pagina-inicio .actividad h3 {
+        min-height: auto;
+        font-size: 16px;
+    }
+
+    .pagina-inicio .actividad p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* LIBROS */
+
+    .pagina-inicio .libros-imagen img {
+        max-height: 250px;
+    }
+
+    .pagina-inicio .libros-texto h3 {
+        font-size: 20px;
+    }
+
+    .pagina-inicio .libros-texto p,
+    .pagina-inicio .libros-texto li {
+        font-size: 14px;
+    }
+
+    /* UBICACIÓN */
+
+    .pagina-inicio .mapa img {
+        height: 230px;
+    }
+
+    .pagina-inicio .transporte h3 {
+        font-size: 21px;
+    }
+
+    .pagina-inicio .transporte p,
+    .pagina-inicio .transporte li {
+        font-size: 14px;
+    }
+
+    /* EL ESPACIO */
+
+    .pagina-inicio .recoleta-imagen img {
+        max-height: 240px;
+    }
+
+    .pagina-inicio .recoleta-texto h3 {
+        font-size: 21px;
+    }
+
+    .pagina-inicio .recoleta-texto p {
+        font-size: 14px;
+    }
+
+    /* CONTACTO Y FAQ */
+
+    .pagina-inicio .formulario h3,
+    .pagina-inicio .faq h3 {
+        font-size: 20px;
+    }
+
+    .pagina-inicio .formulario > p,
+    .pagina-inicio .pregunta p {
+        font-size: 14px;
+    }
+
+    .pagina-inicio .pregunta h4 {
+        font-size: 15px;
+    }
+
+    .pagina-inicio .campo label {
+        font-size: 14px;
+    }
+
+    .pagina-inicio .campo input,
+    .pagina-inicio .campo textarea {
+        font-size: 14px;
+    }
+
+    .pagina-inicio .boton {
+    display: table;
+    width: fit-content;
+    font-size: 13px;
+    padding: 11px 20px;
+    margin: 20px auto 0;
+    }
+
+    /* FOOTER */
+
+    .pagina-inicio .footer {
+        padding: 25px 12px;
+    }
+
+    .pagina-inicio .redes {
+        margin-bottom: 12px;
+    }
+
+    .pagina-inicio .redes img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .pagina-inicio .footer p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+    .pagina-festival .festival-contenido {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .pagina-festival .festival-texto {
+        width: 100%;
+    }
+
+    .pagina-festival .festival-imagen {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    .pagina-festival .festival-imagen img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    .pagina-festival .festival {
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    .pagina-festival .festival .titulo-seccion {
+        margin-top: 0;
+        margin-bottom: 20px;
+        transform: none;
+    }
+
+    .pagina-festival .festival-texto {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .pagina-festival .festival-texto h2 {
+        font-size: 21px;
+    }
+
+    .pagina-festival .festival-texto p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    
+    
+/* FESTIVAL */
+
+.pagina-festival .festival {
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+.pagina-festival .festival .titulo-seccion {
+    margin-top: 0;
+    margin-bottom: 20px;
+    transform: none;
+}
+
+.pagina-festival .festival-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.pagina-festival .festival-texto {
+    width: 100%;
+    padding-top: 0;
+}
+
+.pagina-festival .festival-texto h2 {
+    font-size: 21px;
+}
+
+.pagina-festival .festival-texto p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 100%;
+    word-break: normal;
+    text-align: left;
+    word-spacing: normal;
+    letter-spacing: normal;
+}
+
+.pagina-festival .festival-imagen {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+    transform: none;
+}
+
+.pagina-festival .festival-imagen img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pagina-festival .experiencia-festival {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+.pagina-festival .datos-festival {
+    padding-top: 25px;
+    padding-bottom: 35px;
+}
+
+.pagina-festival .datos-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.pagina-festival .dato {
+    width: 100%;
+    max-width: 320px;
+    min-height: 0;
+    flex: none;
+    padding: 22px 18px;
+    border-radius: 12px;
+}
+
+.pagina-festival .dato h3 {
+    font-size: 19px;
+}
+
+.pagina-festival .dato p {
+    font-size: 15px;
+}
+
+.pagina-festival .salto-festival {
+    display: none;
+}
+
+/* ILUSTRADORES */
+
+   .pagina-ilustradores .lista-ilustradores {
+      width: 90%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+
+   .pagina-ilustradores .ilustrador {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      min-width: 0;
+      margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    .pagina-ilustradores .libro-texto {
+        min-width: 0;
+        padding: 18px 20px 22px;
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+     .pagina-ilustradores .libro-texto p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .pagina-ilustradores .libro-texto br {
+        display: none;
+    }
+
+    .pagina-ilustradores .libro-imagen {
+        height: auto;
+        min-height: 0;
+        padding: 15px;
+    }
+
+    .pagina-ilustradores .libro-imagen img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+    }
+    .pagina-libros .lista-libros {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-auto-flow: row;
+        gap: 25px;
+    }
+
+    .pagina-libros .libro {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pagina-libros .libro-texto p {
+        text-align: left;
+    }
+
+    .pagina-libros .libro-texto p br {
+        display: none;
+    }
+
+    body.pagina-libros {
+        background-color: #e6e0ee;
+    }
+   .pagina-libros .libros-descripcion {
+    text-align: left;
+   }
+   .pagina-libros .frase-unida {
+    white-space: nowrap;
+}
+   
+    /* AJUSTE DE TÍTULOS */
+
+   .libros-principal h1 {
+     font-size: 30px;
+}
+   .pagina-festival .titulo-seccion h1,
+   .pagina-festival .titulo-seccion h2 {
+     font-size: 30px;
+}
+
+}
+
+/* MEDIA QUERY: (min-width: 1101px) */
+
+@media (min-width: 1101px) {
+    .encabezado-contenido {
+        display: grid;
+        grid-template-columns: 200px minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 20px;
+        min-height: 82px;
+    }
+
+    .logo {
+        grid-column: 1;
+        align-self: center;
+        margin-left: -60px;
+    }
+
+    .menu {
+        grid-column: 2;
+        align-self: center;
+        justify-content: center;
+        flex-wrap: nowrap;
+        gap: 18px;
+        margin: 0;
+    }
+
+    .acciones-encabezado {
+        grid-column: 3;
+        align-self: center;
+        justify-self: end;
+        margin: 0;
+    }
+    .pagina-libros .boton-menu {
+        display: none;
+    }
+
+    .pagina-libros .encabezado-contenido {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.pagina-libros .logo {
+    margin-left: -60px;
+    flex-shrink: 0;
+}
+
+.pagina-libros .menu {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 18px;
+    margin-left: auto;
+}
+
+    .pagina-libros .menu {
+        display: flex;
+    }
+    .pagina-festival .acciones-encabezado,
+    .pagina-actividades .acciones-encabezado,
+    .pagina-ilustradores .acciones-encabezado {
+        display: none;
+    }
+}
+
+/* MEDIA QUERY: (max-width: 1199px) */
+
+@media (max-width: 1199px) {
+    .encabezado {
+        position: relative;
+    }
+
+    .encabezado-contenido {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        min-height: 82px;
+    }
+
+    /* LOGO */
+
+    .encabezado .logo {
+        order: 1;
+        display: block;
+        margin-left: 0;
+        margin-right: auto;
+        width: 160px;
+        flex: 0 0 160px;
+        min-width: 0;
+    }
+
+    .encabezado .logo img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* NAVBAR Y HAMBURGUESA */
+
+    .encabezado .acciones-encabezado {
+    order: 2;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.encabezado .navbar {
+    order: 3;
+    display: flex;
+    flex: 0 0 auto;
+    width: auto;
+    margin-left: 0;
+    position: static;
+}
+
+    .encabezado .boton-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 35px;
+        height: 35px;
+        padding: 5px;
+        border: none;
+        background: transparent;
+        box-shadow: none;
+        flex-shrink: 0;
+    }
+
+    .encabezado .boton-menu span {
+        display: block;
+        width: 25px;
+        height: 2px;
+        background-color: #263B42;
+        border-radius: 2px;
+    }
+
+    .encabezado .navbar-toggler:focus {
+        box-shadow: none;
+    }
+
+    /* MENÚ DESPLEGABLE */
+
+    .encabezado .navbar-collapse {
+    position: absolute;
+    top: 82px;
+    left: -15px;
+    right: -15px;
+    width: auto;
+    max-height: calc(100vh - 82px);
+    overflow-y: auto;
+    background-color: var(--fondo-claro);
+    padding: 15px 35px;
+    z-index: 1000;
+}
+
+    .encabezado .menu .navbar-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .encabezado .menu .nav-link {
+    display: block;
+    padding: 5px 0;
+    }
+
+    
+    .pagina-inicio .encabezado-contenido {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .pagina-inicio .logo {
+        margin-left: 0;
+        margin-right: auto;
+        flex-shrink: 0;
+    }
+
+    .pagina-inicio .encabezado .navbar {
+        margin-left: auto;
+        flex-shrink: 0;
+    }
+
+    .pagina-inicio .encabezado .navbar-collapse.collapse:not(.show) {
+        display: none;
+    }
+
+    .pagina-inicio .encabezado .navbar-collapse.show {
+        display: block;
+    }
+}
+
+/* MEDIA QUERY: (min-width: 1200px) */
+
+@media (min-width: 1200px) {
+    .pagina-tienda .seccion-tienda.principal {
+        padding: 75px 0 35px;
+    }
+
+    .pagina-tienda .seccion-tienda h1 {
+        font-family: "Nunito", sans-serif;
+        font-size: 38px;
+        font-weight: 800;
+        line-height: 1.2;
+        margin-bottom: 15px;
+        color: var(--titulos);
+    }
+
+    .pagina-tienda .subtitulo-tienda {
+        font-family: "Poppins", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.6;
+        color: var(--texto-secundario);
+    }
+}
